@@ -66,9 +66,9 @@ Using **BERT** for contextual understanding helps the model capture the true mea
 
 | Metric              | Value  |
 |----------------------|--------|
-| Training Accuracy    | ~97%   |
-| Validation Accuracy  | ~89%   |
-| Test Accuracy        | ~87%   |
+| Training Accuracy    | ~95%   |
+| Validation Accuracy  | ~94%   |
+| Test Accuracy        | ~93%   |
 | F1-Score             | ~0.86  |
 
 > Note: Accuracy may vary slightly depending on random seed and hardware.
@@ -86,10 +86,34 @@ Using **BERT** for contextual understanding helps the model capture the true mea
 - **Streamlit**
 
 ---
+## 🔗 Download Pretrained Model
+
+You can download the pretrained model and tokenizer files from Hugging Face using the repository link below:
+
+**Repository:** [hustler04 / FakeNewsDetection](https://huggingface.co/hustler04/FakeNewsDetection/tree/main)
+
+To use it in your local environment:
 
 ## 💾 How to Run the Project
 
 ### 1. Clone the Repository
-```bash
-git clone https://github.com/<your-username>/Fake-News-Detection-BERT.git
+bash
+git clone https://github.com/abhay-0907/FakeNewsDetection.git
 cd Fake-News-Detection-BERT
+
+### 2. Create and Activate a Virtual Environment
+For Windows:
+python -m venv venv
+venv\Scripts\activate
+
+For macOS / Linux:
+python3 -m venv venv
+source venv/bin/activate
+
+### 3. Install Dependencies
+pip install -r requirements.txt
+
+### 4. Run the Streamlit App
+streamlit run app.py
+
+
